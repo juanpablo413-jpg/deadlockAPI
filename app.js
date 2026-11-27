@@ -311,7 +311,7 @@ async function fetchJson(path, params = {}) {
   try {
     res = await fetch(url);
   } catch (e) {
-    throw new Error("No se pudo conectar con la API. Revisa tu internet; si abriste el archivo con doble clic, prueba servirlo con un servidor local (por ejemplo, la extensión Live Server).");
+    throw new Error("No se pudo conectar con la API. Revisa tu internet");
   }
 
   if (!res.ok) {
